@@ -4,4 +4,4 @@
 
 [Entities](https://github.com/hpdex-project/hpdex-info/wiki/entities)
 
-[queries](https://github.com/hpdex-project/hpdex-info/wiki/queries)
+[Queries](https://github.com/hpdex-project/hpdex-info/wiki/queries)

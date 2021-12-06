@@ -6,8 +6,8 @@ Each entity is defined with a value type, which will always be a base AssemblySc
 
 ### Uniswap Factory
 
-因为是fork的原因，所以我们没有改变他们的原来代码的字段，继续使用uniswap字段名称,ETH代表的就是我们平台币HPB
-Because of forking uniswape , we did not change the field of original code and continued to use original code name. Eth represents platform currency HPB
+
+Because of forking uniswap , we did not change the field of original code and continued to use original code name. Eth represents platform currency HPB
 
 The Uniswap Factory entity is responsible for storing aggregate information across all Hpdex pairs. It can be used to view stats about total liquidity, volume, amount of pairs and more. There is only one UniswapFactory entity in the subgraph.
 
@@ -164,21 +164,21 @@ for more information on amounts.
 
 ### Bundle
 
-下文所有的ethPrice代表的就是我们主网代币HPB的美元价格
+All ethPrice below represents the USD price of our mainnet token HPB
 
-The Bundle is used as a global store of derived ETH price in USD. Because there is
+The Bundle is used as a global store of derived HPB price in USD. Because there is
 no guaranteed common base token across pairs, a global reference of USD price is useful
-for deriving other USD values. The Bundle entity stores an updated weighted average of ETH<->Stablecoin pair prices. This provides a strong estimate for the USD price of ETH that can
+for deriving other USD values. The Bundle entity stores an updated weighted average ofHPB<->Stablecoin pair prices. This provides a strong estimate for the USD price of HPB that can
 be used in other places in the subgraph.
 
 | Field Name | Value Type | Description                                           |
 | ---------- | ---------- | ----------------------------------------------------- |
 | id         | ID         | constant 1                                            |
-| ethPrice   | BigDecimal | derived price of ETH in USD based on stablecoin pairs |
+| ethPrice   | BigDecimal | derived price of HPB in USD based on stablecoin pairs |
 
 ## Historical Entities
 
-The subgraph tracks aggregated information grouped by days to provide insights to daily activity on Uniswap. While [time travel queries](https://blocklytics.org/blog/ethereum-blocks-subgraph-made-for-time-travel/)（文档可以看这里，查询在这个地址查（https://info.hpdex.org/subgraphs/name/blocklytics/ethereum-blocks/graphql）） can be used for direct comparison against values in the past, it is much more expensive to query grouped data. For this reason the subgraph tracks information grouped in daily buckets, using timestamps provided by contract events. These entities can be used to query things like total volume on a given day, price of a token on a given day, etc.
+The subgraph tracks aggregated information grouped by days to provide insights to daily activity on Uniswap. While [time travel queries](https://blocklytics.org/blog/ethereum-blocks-subgraph-made-for-time-travel/)（query api url :（https://info.hpdex.org/subgraphs/name/blocklytics/ethereum-blocks/graphql）） can be used for direct comparison against values in the past, it is much more expensive to query grouped data. For this reason the subgraph tracks information grouped in daily buckets, using timestamps provided by contract events. These entities can be used to query things like total volume on a given day, price of a token on a given day, etc.
 
 For each DayData type, a new entity is created each day.
 

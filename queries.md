@@ -22,7 +22,7 @@ All time volume in USD, total liquidity in USD, all time transaction count.
 
 #### Global Historical lookup
 
-To get a snapshot of past state, use The Graph's block query feature and query at a previous block. See this post to get more information about [fetching block numbers from timestamps](https://blocklytics.org/blog/ethereum-blocks-subgraph-made-for-time-travel/)（文档可以看这里，查询在这个地址查（https://info.hpdex.org/subgraphs/name/blocklytics/ethereum-blocks/graphql））. This can be used to calculate things like 24hr volume.
+To get a snapshot of past state, use The Graph's block query feature and query at a previous block. See this post to get more information about [fetching block numbers from timestamps](https://blocklytics.org/blog/ethereum-blocks-subgraph-made-for-time-travel/)（query api url :https://info.hpdex.org/subgraphs/name/blocklytics/ethereum-blocks/graphql）. This can be used to calculate things like 24hr volume.
 
 ```
 {
@@ -257,10 +257,10 @@ Like pair and global daily lookups, tokens have daily entities that can be queri
 
 ### ETH Price
 
-代表的就是我们自己的主网代币的价格HPB
+
 It represents the price HPB of our own main network token
 
-You can use the Bundle entity to query current USD price of ETH in Uniswap based on a weighted average of stablecoins.
+You can use the Bundle entity to query current USD price of HPB in hpdex based on a weighted average of stablecoins.
 
 ```
 {

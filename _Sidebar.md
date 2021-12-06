@@ -1,6 +1,6 @@
 ### API Documents
 
-[Overiew](https://github.com/hpdex-project/hpdex-info/wiki/overiews)
+[Overview](https://github.com/hpdex-project/hpdex-info/wiki/overview)
 
 [Entities](https://github.com/hpdex-project/hpdex-info/wiki/entities)
 

@@ -16,6 +16,6 @@ To learn more about querying a subgraph refer to [The Graph's documentation](htt
 
 ## Version
 
-hpdex是fork uniswap v2版本的去中心化交易所。然后部署到我们的主网HPB上，所以我们自己搭建了graph节点，来提供查询服务。
-Hpdex is a decentralized exchange fork form uniswap v2.      deployed on main network HPB,  we set our own graph node for providing query services.
+
+Hpdex is a decentralized exchange fork form uniswap v2. deployed on main network HPB,  we set our own graph node for providing query services.
 

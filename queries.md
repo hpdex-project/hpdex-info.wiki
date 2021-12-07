@@ -22,7 +22,7 @@ All time volume in USD, total liquidity in USD, all time transaction count.
 
 #### Global Historical lookup
 
-To get a snapshot of past state, use The Graph's block query feature and query at a previous block. See this post to get more information about [fetching block numbers from timestamps](https://blocklytics.org/blog/ethereum-blocks-subgraph-made-for-time-travel/)（query api url :https://info.hpdex.org/subgraphs/name/blocklytics/ethereum-blocks/graphql）. This can be used to calculate things like 24hr volume.
+To get a snapshot of past state, use The Graph's block query feature and query at a previous block. See this post to get more information about [fetching block numbers from timestamps](https://blocklytics.org/blog/ethereum-blocks-subgraph-made-for-time-travel/)（query api url :https://info.hpdex.org/subgraphs/name/blocklytics/ethereum-blocks/graphql ）. This can be used to calculate things like 24hr volume.
 
 ```
 {
